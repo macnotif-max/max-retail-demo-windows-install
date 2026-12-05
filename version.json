@@ -1,0 +1,10 @@
+{
+  "version": "1.0.38",
+  "sha256": "563abdbb2078b813fd5a161c66fe612c5695889a9f219f5c6cb2bf7c325973fa",
+  "file": "update.zip",
+  "parts": [
+    "update.zip.001",
+    "update.zip.002"
+  ],
+  "date": "2026-12-05T16:03:43.397244Z"
+}
