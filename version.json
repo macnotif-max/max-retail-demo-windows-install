@@ -1,0 +1,10 @@
+{
+  "version": "2.0.57",
+  "sha256": "ee860b0f023329f27dd726620b2aa9de86c62cdb4b39d0c84f29ba4d7be738b9",
+  "file": "update.zip",
+  "parts": [
+    "update.zip.001",
+    "update.zip.002"
+  ],
+  "date": "2026-12-15T12:13:42.0655346Z"
+}
